@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f91abee9ce0e045faa6ed6e334ed6d55, type: 3}
+  m_Name: GoogleSignInNativeSettings
+  m_EditorClassIdentifier: Assembly-CSharp::GoogleSignInNativeSettingsSO
+  webClientId: 436217815663-k92d9a2hdpst0ek6j2qnp4qn420q41q7.apps.googleusercontent.com
+  iosClientId: 436217815663-jjbr5ta0f0g231tc7r7a47d14knsr0me.apps.googleusercontent.com
+  iosReversedClientId: com.googleusercontent.apps.436217815663-jjbr5ta0f0g231tc7r7a47d14knsr0me
