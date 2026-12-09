@@ -106,7 +106,6 @@ public class GoogleSignInManager : MonoBehaviour
     public void HandleSignInSuccess(string idToken)
     {
         UpdateStatus($"Native sign-in success. ID Token received.", false);
-        Debug.Log("[GoogleSignInManager] ID Token: " + idToken);
         OnSignInSuccess?.Invoke(idToken);
     }
 
