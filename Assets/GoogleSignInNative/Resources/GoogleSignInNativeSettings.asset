@@ -12,6 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f91abee9ce0e045faa6ed6e334ed6d55, type: 3}
   m_Name: GoogleSignInNativeSettings
   m_EditorClassIdentifier: Assembly-CSharp::GoogleSignInNativeSettingsSO
-  webClientId: 436217815663-k92d9a2hdpst0ek6j2qnp4qn420q41q7.apps.googleusercontent.com
+  webClientId: 1027804277837-baud8l3q0111jh6h7gg689ttvfdk3sq5.apps.googleusercontent.com
   iosClientId: 436217815663-jjbr5ta0f0g231tc7r7a47d14knsr0me.apps.googleusercontent.com
   iosReversedClientId: com.googleusercontent.apps.436217815663-jjbr5ta0f0g231tc7r7a47d14knsr0me
